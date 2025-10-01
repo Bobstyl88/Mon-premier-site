@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prendre rendez-vous - Gourmet Break</title>
+    <meta name="description" content="Prenez rendez-vous pour une consultation personnalisée. Wedding cakes, événements spéciaux, créations sur mesure. Réservez votre créneau en ligne.">
+    
+    <!-- Preload fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__container">
+                <div class="nav__logo">
+                    <a href="index.html">
+                        <h1>Gourmet Break</h1>
+                    </a>
+                </div>
+                <ul class="nav__menu" id="nav-menu">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Accueil</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="about.html" class="nav__link">À propos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="creations.html" class="nav__link">Nos créations</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="appointment.html" class="nav__link active">Rendez-vous</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="contact.html" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__toggle" id="nav-toggle">
+                    <span class="nav__bar"></span>
+                    <span class="nav__bar"></span>
+                    <span class="nav__bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-hero__title">Prendre rendez-vous</h1>
+                <p class="page-hero__subtitle">Consultation personnalisée pour vos créations sur mesure</p>
+            </div>
+        </section>
+
+        <!-- Appointment Form -->
+        <section class="appointment">
+            <div class="container">
+                <div class="appointment__content">
+                    <div class="appointment__form-container">
+                        <h2>Réservez votre consultation</h2>
+                        <p class="appointment__description">
+                            Remplissez ce formulaire pour planifier une consultation personnalisée. 
+                            Nous vous contacterons dans les 24h pour confirmer votre rendez-vous.
+                        </p>
+                        
+                        <form class="appointment__form" id="appointment-form">
+                            <div class="form__group">
+                                <label for="service" class="form__label">Type de service *</label>
+                                <select id="service" name="service" class="form__select" required>
+                                    <option value="">Sélectionnez un service</option>
+                                    <option value="wedding-cake">Wedding Cake</option>
+                                    <option value="event-catering">Événement / Traiteur</option>
+                                    <option value="custom-creation">Création sur mesure</option>
+                                    <option value="consultation">Consultation générale</option>
+                                    <option value="other">Autre</option>
+                                </select>
+                            </div>
+
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="firstName" class="form__label">Prénom *</label>
+                                    <input type="text" id="firstName" name="firstName" class="form__input" required>
+                                </div>
+                                <div class="form__group">
+                                    <label for="lastName" class="form__label">Nom *</label>
+                                    <input type="text" id="lastName" name="lastName" class="form__input" required>
+                                </div>
+                            </div>
+
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="email" class="form__label">Email *</label>
+                                    <input type="email" id="email" name="email" class="form__input" required>
+                                </div>
+                                <div class="form__group">
+                                    <label for="phone" class="form__label">Téléphone *</label>
+                                    <input type="tel" id="phone" name="phone" class="form__input" required>
+                                </div>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="eventDate" class="form__label">Date de l'événement</label>
+                                <input type="date" id="eventDate" name="eventDate" class="form__input">
+                            </div>
+
+                            <div class="form__group">
+                                <label for="guestCount" class="form__label">Nombre d'invités</label>
+                                <select id="guestCount" name="guestCount" class="form__select">
+                                    <option value="">Sélectionnez</option>
+                                    <option value="1-10">1-10 personnes</option>
+                                    <option value="11-25">11-25 personnes</option>
+                                    <option value="26-50">26-50 personnes</option>
+                                    <option value="51-100">51-100 personnes</option>
+                                    <option value="100+">Plus de 100 personnes</option>
+                                </select>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="budget" class="form__label">Budget approximatif</label>
+                                <select id="budget" name="budget" class="form__select">
+                                    <option value="">Sélectionnez</option>
+                                    <option value="<200">Moins de 200€</option>
+                                    <option value="200-500">200€ - 500€</option>
+                                    <option value="500-1000">500€ - 1000€</option>
+                                    <option value="1000-2000">1000€ - 2000€</option>
+                                    <option value="2000+">Plus de 2000€</option>
+                                </select>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="preferredDate" class="form__label">Date de rendez-vous préférée</label>
+                                <input type="date" id="preferredDate" name="preferredDate" class="form__input">
+                            </div>
+
+                            <div class="form__group">
+                                <label for="preferredTime" class="form__label">Heure préférée</label>
+                                <select id="preferredTime" name="preferredTime" class="form__select">
+                                    <option value="">Sélectionnez</option>
+                                    <option value="morning">Matin (9h-12h)</option>
+                                    <option value="afternoon">Après-midi (14h-17h)</option>
+                                    <option value="evening">Soirée (17h-19h)</option>
+                                </select>
+                            </div>
+
+                            <div class="form__group">
+                                <label for="message" class="form__label">Détails de votre projet</label>
+                                <textarea id="message" name="message" class="form__textarea" rows="5" placeholder="Décrivez votre projet, vos goûts, vos couleurs préférées, etc."></textarea>
+                            </div>
+
+                            <div class="form__group">
+                                <label class="form__checkbox-label">
+                                    <input type="checkbox" name="newsletter" class="form__checkbox">
+                                    <span class="form__checkbox-text">Je souhaite recevoir la newsletter avec nos nouveautés</span>
+                                </label>
+                            </div>
+
+                            <div class="form__group">
+                                <label class="form__checkbox-label">
+                                    <input type="checkbox" name="privacy" class="form__checkbox" required>
+                                    <span class="form__checkbox-text">J'accepte la <a href="#" class="form__link">politique de confidentialité</a> *</span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--full">Envoyer la demande</button>
+                        </form>
+                    </div>
+
+                    <div class="appointment__info">
+                        <h3>Informations pratiques</h3>
+                        
+                        <div class="info__card">
+                            <h4>Durée de la consultation</h4>
+                            <p>30 à 45 minutes selon la complexité de votre projet</p>
+                        </div>
+
+                        <div class="info__card">
+                            <h4>Ce que nous aborderons</h4>
+                            <ul>
+                                <li>Vos goûts et préférences</li>
+                                <li>Le style et l'ambiance souhaités</li>
+                                <li>Les contraintes techniques</li>
+                                <li>Le budget et les délais</li>
+                                <li>Les options de personnalisation</li>
+                            </ul>
+                        </div>
+
+                        <div class="info__card">
+                            <h4>Délais de réservation</h4>
+                            <p>Nous recommandons de réserver au moins 2 semaines à l'avance pour les wedding cakes et 1 semaine pour les autres créations.</p>
+                        </div>
+
+                        <div class="info__card">
+                            <h4>Contact direct</h4>
+                            <p>Pour les demandes urgentes, n'hésitez pas à nous appeler directement :</p>
+                            <p><strong><a href="tel:+241066631517">066631517</a></strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq">
+            <div class="container">
+                <h2 class="section__title">Questions fréquentes</h2>
+                <div class="faq__list">
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Combien coûte une consultation ?</span>
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>La consultation est gratuite pour tous nos clients. Elle nous permet de mieux comprendre vos besoins et de vous proposer un devis personnalisé.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Puis-je annuler ou reporter mon rendez-vous ?</span>
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Oui, vous pouvez annuler ou reporter votre rendez-vous jusqu'à 24h à l'avance. Contactez-nous par téléphone ou email pour effectuer ce changement.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Quels documents dois-je apporter ?</span>
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Apportez des photos d'inspiration, les couleurs de votre événement, et toute information sur le lieu et l'ambiance souhaitée. Plus vous nous donnez de détails, mieux nous pourrons vous conseiller.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Proposez-vous des dégustations ?</span>
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Oui, nous proposons des dégustations pour les wedding cakes et les créations importantes. C'est l'occasion de choisir vos saveurs préférées et de valider le goût final.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq__item">
+                        <button class="faq__question" aria-expanded="false">
+                            <span>Livrez-vous sur Paris ?</span>
+                            <span class="faq__icon">+</span>
+                        </button>
+                        <div class="faq__answer">
+                            <p>Nous livrons dans tout Paris et la petite couronne. Pour les livraisons plus éloignées, nous pouvons organiser un transport spécialisé moyennant des frais supplémentaires.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Gourmet Break</h3>
+                    <p class="footer__description">
+                        Créations artisanales d'exception depuis plus de 15 ans. 
+                        Pâtisseries fines, wedding cakes et événements spéciaux.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social__link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social__link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Contact</h4>
+                    <div class="footer__contact">
+                        <p><strong>Adresse :</strong><br>LBV 9 étages<br>Libreville</p>
+                        <p><strong>Téléphone :</strong><br><a href="tel:+241066631517">066631517</a></p>
+                        <p><strong>Email :</strong><br><a href="mailto:test@gourmetbreak.com">test@gourmetbreak.com</a></p>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Horaires</h4>
+                    <div class="footer__hours">
+                        <p>Lundi - Vendredi : 8h00 - 19h00</p>
+                        <p>Samedi : 8h00 - 18h00</p>
+                        <p>Dimanche : Fermé</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Gourmet Break. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/appointment.js"></script>
+</body>
+</html>

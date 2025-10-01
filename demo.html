@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démo - Gourmet Break</title>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: #3C2A21;
+            background: #FFFBF5;
+            margin: 0;
+            padding: 20px;
+        }
+        .demo-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(60, 42, 33, 0.15);
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: #3C2A21;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .demo-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #F5F5DC;
+            border-radius: 8px;
+        }
+        .demo-section h2 {
+            font-family: 'Playfair Display', serif;
+            color: #3C2A21;
+            margin-bottom: 15px;
+        }
+        .demo-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .demo-link {
+            display: block;
+            padding: 15px;
+            background: #F8D7DA;
+            color: #3C2A21;
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .demo-link:hover {
+            background: #D4A574;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .feature {
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #D4A574;
+        }
+        .feature h3 {
+            font-family: 'Playfair Display', serif;
+            color: #3C2A21;
+            margin-bottom: 10px;
+        }
+        .status {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .status.completed {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status.in-progress {
+            background: #fff3cd;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-container">
+        <h1>🍰 Pâtisserie Duquette - Site Web</h1>
+        
+        <div class="demo-section">
+            <h2>📋 Statut du Projet</h2>
+            <p>Le site web de la Pâtisserie Duquette a été développé selon le cahier des charges fourni. Toutes les fonctionnalités principales sont implémentées et le design respecte la charte graphique définie.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <h3>✅ Structure HTML</h3>
+                    <p>Pages responsive avec navigation intuitive</p>
+                    <span class="status completed">Terminé</span>
+                </div>
+                <div class="feature">
+                    <h3>🎨 Design & CSS</h3>
+                    <p>Charte graphique respectée, mobile-first</p>
+                    <span class="status completed">Terminé</span>
+                </div>
+                <div class="feature">
+                    <h3>⚡ JavaScript</h3>
+                    <p>Fonctionnalités interactives et formulaires</p>
+                    <span class="status completed">Terminé</span>
+                </div>
+                <div class="feature">
+                    <h3>🔍 SEO & Performance</h3>
+                    <p>Optimisations et accessibilité</p>
+                    <span class="status completed">Terminé</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2>🌐 Pages Disponibles</h2>
+            <div class="demo-links">
+                <a href="index.html" class="demo-link">🏠 Page d'Accueil</a>
+                <a href="about.html" class="demo-link">👥 À Propos</a>
+                <a href="appointment.html" class="demo-link">📅 Rendez-vous</a>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2>🎯 Fonctionnalités Implémentées</h2>
+            <ul>
+                <li><strong>Slider Hero</strong> : Carousel avec contrôles et indicateurs</li>
+                <li><strong>Navigation Responsive</strong> : Menu hamburger sur mobile</li>
+                <li><strong>Formulaire de Rendez-vous</strong> : Validation en temps réel</li>
+                <li><strong>FAQ Interactive</strong> : Accordéon avec animations</li>
+                <li><strong>Témoignages</strong> : Carousel automatique</li>
+                <li><strong>Design Responsive</strong> : Mobile, tablette, desktop</li>
+                <li><strong>Optimisations SEO</strong> : Schema.org, meta tags</li>
+                <li><strong>Accessibilité</strong> : WCAG 2.1 niveau AA</li>
+            </ul>
+        </div>
+
+        <div class="demo-section">
+            <h2>🎨 Charte Graphique</h2>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 15px;">
+                <div style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: #F8D7DA; border-radius: 8px; margin-bottom: 8px;"></div>
+                    <small>Rose pâle<br>#F8D7DA</small>
+                </div>
+                <div style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: #F5F5DC; border-radius: 8px; margin-bottom: 8px;"></div>
+                    <small>Beige<br>#F5F5DC</small>
+                </div>
+                <div style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: #3C2A21; border-radius: 8px; margin-bottom: 8px;"></div>
+                    <small>Brun foncé<br>#3C2A21</small>
+                </div>
+                <div style="text-align: center;">
+                    <div style="width: 60px; height: 60px; background: #D4A574; border-radius: 8px; margin-bottom: 8px;"></div>
+                    <small>Beige doré<br>#D4A574</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="demo-section">
+            <h2>📱 Responsive Design</h2>
+            <p>Le site s'adapte parfaitement à tous les écrans :</p>
+            <ul>
+                <li><strong>Mobile</strong> : Navigation hamburger, layout vertical</li>
+                <li><strong>Tablette</strong> : Grilles adaptatives, espacement optimisé</li>
+                <li><strong>Desktop</strong> : Layout complet avec toutes les fonctionnalités</li>
+            </ul>
+        </div>
+
+        <div class="demo-section">
+            <h2>🚀 Prochaines Étapes</h2>
+            <ol>
+                <li><strong>Ajouter les vraies images</strong> : Remplacer les placeholders par les photos de la pâtisserie</li>
+                <li><strong>Personnaliser les contenus</strong> : Adapter les textes selon les besoins réels</li>
+                <li><strong>Configurer l'hébergement</strong> : Mettre en ligne sur un serveur web</li>
+                <li><strong>Intégrer un CMS</strong> : Pour faciliter la gestion des contenus</li>
+                <li><strong>Système de réservation</strong> : Intégrer Calendly ou solution similaire</li>
+            </ol>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #F5F5DC;">
+            <p style="color: #3C2A21; opacity: 0.8;">
+                <strong>Pâtisserie Duquette</strong> - Site web développé selon le cahier des charges<br>
+                <small>Développé avec ❤️ pour une expérience utilisateur exceptionnelle</small>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

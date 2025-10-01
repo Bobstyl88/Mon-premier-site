@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Break - Pâtisseries fines et Wedding Cakes</title>
+    <meta name="description" content="Découvrez les créations exceptionnelles de Gourmet Break. Pâtisseries fines, wedding cakes et événements spéciaux. Prenez rendez-vous pour vos créations sur mesure.">
+    
+    <!-- Preload fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Gourmet Break",
+        "description": "Pâtisseries fines et wedding cakes artisanaux",
+        "url": "https://gourmetbreak.com",
+        "telephone": "+241-066631517",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "LBV 9 étages",
+            "addressLocality": "Libreville",
+            "addressCountry": "GA"
+        },
+        "openingHours": "Mo-Sa 08:00-19:00",
+        "servesCuisine": "French Pastry"
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__container">
+                <div class="nav__logo">
+                    <h1>Gourmet Break</h1>
+                </div>
+                <ul class="nav__menu" id="nav-menu">
+                    <li class="nav__item">
+                        <a href="#accueil" class="nav__link active">Accueil</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#apropos" class="nav__link">À propos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#creations" class="nav__link">Nos créations</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#rendez-vous" class="nav__link">Rendez-vous</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__toggle" id="nav-toggle">
+                    <span class="nav__bar"></span>
+                    <span class="nav__bar"></span>
+                    <span class="nav__bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="accueil" class="hero">
+            <div class="hero__slider">
+                <div class="hero__slide active">
+                    <div class="hero__content">
+                        <h2 class="hero__title">Créations artisanales d'exception</h2>
+                        <p class="hero__description">Découvrez nos pâtisseries fines et wedding cakes uniques, créés avec passion et savoir-faire traditionnel.</p>
+                        <a href="#rendez-vous" class="btn btn--primary">Prendre rendez-vous</a>
+                    </div>
+                    <div class="hero__image">
+                        <img src="images/hero-1.jpg" alt="Pâtisseries artisanales" loading="eager">
+                    </div>
+                </div>
+                <div class="hero__slide">
+                    <div class="hero__content">
+                        <h2 class="hero__title">Wedding Cakes sur mesure</h2>
+                        <p class="hero__description">Créez le gâteau de mariage de vos rêves avec nos créations personnalisées et uniques.</p>
+                        <a href="#rendez-vous" class="btn btn--primary">Consulter nos créations</a>
+                    </div>
+                    <div class="hero__image">
+                        <img src="images/hero-2.jpg" alt="Wedding cake sur mesure" loading="lazy">
+                    </div>
+                </div>
+                <div class="hero__slide">
+                    <div class="hero__content">
+                        <h2 class="hero__title">Événements spéciaux</h2>
+                        <p class="hero__description">Mariages, anniversaires, entreprises - nous créons des desserts exceptionnels pour tous vos événements.</p>
+                        <a href="#contact" class="btn btn--primary">Nous contacter</a>
+                    </div>
+                    <div class="hero__image">
+                        <img src="images/hero-3.jpg" alt="Événements spéciaux" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            <div class="hero__controls">
+                <button class="hero__control hero__control--prev" aria-label="Image précédente">‹</button>
+                <button class="hero__control hero__control--next" aria-label="Image suivante">›</button>
+            </div>
+            <div class="hero__indicators">
+                <span class="hero__indicator active" data-slide="0"></span>
+                <span class="hero__indicator" data-slide="1"></span>
+                <span class="hero__indicator" data-slide="2"></span>
+            </div>
+        </section>
+
+        <!-- Spécialités Section -->
+        <section class="specialties">
+            <div class="container">
+                <h2 class="section__title">Nos spécialités</h2>
+                <div class="specialties__grid">
+                    <div class="specialty__card">
+                        <div class="specialty__image">
+                            <img src="images/specialty-1.jpg" alt="Macarons artisanaux" loading="lazy">
+                        </div>
+                        <div class="specialty__content">
+                            <h3 class="specialty__title">Macarons artisanaux</h3>
+                            <p class="specialty__description">Découvrez nos macarons aux saveurs uniques, créés selon les recettes traditionnelles françaises.</p>
+                        </div>
+                    </div>
+                    <div class="specialty__card">
+                        <div class="specialty__image">
+                            <img src="images/specialty-2.jpg" alt="Wedding cakes" loading="lazy">
+                        </div>
+                        <div class="specialty__content">
+                            <h3 class="specialty__title">Wedding Cakes</h3>
+                            <p class="specialty__description">Gâteaux de mariage sur mesure, alliant esthétique raffinée et saveurs exceptionnelles.</p>
+                        </div>
+                    </div>
+                    <div class="specialty__card">
+                        <div class="specialty__image">
+                            <img src="images/specialty-3.jpg" alt="Pâtisseries fines" loading="lazy">
+                        </div>
+                        <div class="specialty__content">
+                            <h3 class="specialty__title">Pâtisseries fines</h3>
+                            <p class="specialty__description">Éclairs, religieuses, mille-feuilles... Nos créations classiques revisitées avec modernité.</p>
+                        </div>
+                    </div>
+                    <div class="specialty__card">
+                        <div class="specialty__image">
+                            <img src="images/specialty-4.jpg" alt="Événements" loading="lazy">
+                        </div>
+                        <div class="specialty__content">
+                            <h3 class="specialty__title">Événements</h3>
+                            <p class="specialty__description">Buffets sucrés personnalisés pour vos événements privés et professionnels.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- À propos Section -->
+        <section id="apropos" class="about">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <h2 class="section__title">Notre histoire</h2>
+                        <p class="about__description">
+                            Depuis plus de 15 ans, Gourmet Break perpétue l'art de la pâtisserie française avec passion et créativité. 
+                            Notre équipe d'artisans pâtissiers crée des desserts d'exception en alliant tradition et innovation.
+                        </p>
+                        <p class="about__description">
+                            Chaque création est le fruit d'un savoir-faire transmis de génération en génération, 
+                            avec des ingrédients sélectionnés avec soin et une attention particulière portée aux détails.
+                        </p>
+                        <a href="about.html" class="btn btn--secondary">En savoir plus</a>
+                    </div>
+                    <div class="about__image">
+                        <img src="images/about.jpg" alt="Équipe de Gourmet Break" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Témoignages Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section__title">Ce que disent nos clients</h2>
+                <div class="testimonials__carousel">
+                    <div class="testimonial__slide active">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">
+                                "Le gâteau de mariage était absolument magnifique ! Non seulement il était délicieux, 
+                                mais il correspondait parfaitement à nos attentes. Un travail d'artiste !"
+                            </p>
+                            <div class="testimonial__author">
+                                <strong>Marie & Pierre</strong>
+                                <span>Mariage - Juin 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial__slide">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">
+                                "Les macarons sont exceptionnels ! Chaque bouchée est un délice. 
+                                Je recommande vivement Gourmet Break pour tous vos événements."
+                            </p>
+                            <div class="testimonial__author">
+                                <strong>Sophie L.</strong>
+                                <span>Client régulier</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial__slide">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">
+                                "Service impeccable et créations d'une qualité remarquable. 
+                                L'équipe a su comprendre nos besoins et les transformer en réalité."
+                            </p>
+                            <div class="testimonial__author">
+                                <strong>Entreprise TechCorp</strong>
+                                <span>Événement d'entreprise</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials__controls">
+                    <button class="testimonial__control testimonial__control--prev" aria-label="Témoignage précédent">‹</button>
+                    <button class="testimonial__control testimonial__control--next" aria-label="Témoignage suivant">›</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="rendez-vous" class="cta">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Prêt à créer vos desserts d'exception ?</h2>
+                    <p class="cta__description">
+                        Prenez rendez-vous pour une consultation personnalisée et découvrez comment nous pouvons 
+                        transformer vos idées en créations gourmandes uniques.
+                    </p>
+                    <div class="cta__buttons">
+                        <a href="appointment.html" class="btn btn--primary">Prendre rendez-vous</a>
+                        <a href="#contact" class="btn btn--outline">Nous contacter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Gourmet Break</h3>
+                    <p class="footer__description">
+                        Créations artisanales d'exception depuis plus de 15 ans. 
+                        Pâtisseries fines, wedding cakes et événements spéciaux.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social__link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social__link" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Contact</h4>
+                    <div class="footer__contact">
+                        <p><strong>Adresse :</strong><br>LBV 9 étages<br>Libreville</p>
+                        <p><strong>Téléphone :</strong><br><a href="tel:+241066631517">066631517</a></p>
+                        <p><strong>Email :</strong><br><a href="mailto:test@gourmetbreak.com">test@gourmetbreak.com</a></p>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Horaires</h4>
+                    <div class="footer__hours">
+                        <p>Lundi - Vendredi : 8h00 - 19h00</p>
+                        <p>Samedi : 8h00 - 18h00</p>
+                        <p>Dimanche : Fermé</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Gourmet Break. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
